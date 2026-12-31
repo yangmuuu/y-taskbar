@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 540 140"><g transform="translate(14 20)"><defs>
+<linearGradient id="base" x2="0.75" y2="1"><stop stop-color="#203c49"/><stop offset="1" stop-color="#081625"/></linearGradient>
+<linearGradient id="branch" x1="0" x2="0.7" y2="1"><stop stop-color="#b1ffcd"/><stop offset="1" stop-color="#20e1c3"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="98" height="98" rx="25" fill="url(#base)"/>
+<path d="M25 28 L50 54 V76" fill="none" stroke="url(#branch)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 54 L75 28" stroke="#39E5C4" stroke-width="14" stroke-linecap="round"/>
+<circle cx="73" cy="57" r="6.5" fill="#ffb55c"/></g><text x="146" y="99" font-family="Segoe UI" font-weight="700" font-size="79" fill="#102231" letter-spacing="-3">Y Taskbar</text></svg>
